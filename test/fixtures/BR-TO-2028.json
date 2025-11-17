@@ -9,13 +9,13 @@
     "_weekday": "Sat"
   },
   {
-    "date": "2028-02-26 00:00:00",
-    "start": "2028-02-26T03:00:00.000Z",
-    "end": "2028-03-01T17:00:00.000Z",
+    "date": "2028-02-29 00:00:00",
+    "start": "2028-02-29T03:00:00.000Z",
+    "end": "2028-03-04T17:00:00.000Z",
     "name": "Carnaval",
     "type": "optional",
-    "rule": "easter -50 PT110H",
-    "_weekday": "Sat"
+    "rule": "easter -47 PT110H",
+    "_weekday": "Tue"
   },
   {
     "date": "2028-03-18 00:00:00",

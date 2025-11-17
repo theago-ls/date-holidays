@@ -32,7 +32,7 @@ holidays:
         name:
           pt: Dia de Tiradentes
           en: Tiradentes' Day
-      easter -50 PT110H:
+      easter -47 PT110H:
         name:
           pt: Carnaval
           en: Carnival
